@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Isha Juwale Portfolio</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+        header {
+            background-color: #0077cc;
+            color: white;
+            padding: 20px 0;
+            text-align: center;
+        }
+        header h1 {
+            margin: 0;
+        }
+        header p {
+            margin: 5px 0 0;
+            font-style: italic;
+        }
+        section {
+            padding: 40px 20px;
+            max-width: 900px;
+            margin: auto;
+            background-color: white;
+            margin-bottom: 20px;
+            border-radius: 10px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+        }
+        section h2 {
+            text-align: center;
+            margin-bottom: 20px;
+            color: #0077cc;
+        }
+        #about img {
+            display: block;
+            margin: 0 auto 20px;
+            border-radius: 50%;
+            width: 150px;
+        }
+        .skills ul {
+            list-style-type: none;
+            padding: 0;
+            text-align: center;
+        }
+        .skills li {
+            display: inline-block;
+            background-color: #0077cc;
+            color: white;
+            padding: 10px 20px;
+            margin: 5px;
+            border-radius: 5px;
+        }
+        .projects .project {
+            margin-bottom: 20px;
+            text-align: center;
+        }
+        .projects img {
+            max-width: 100%;
+            border-radius: 10px;
+        }
+        .contact a {
+            color: #0077cc;
+            text-decoration: none;
+        }
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 20px 0;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header Section -->
+    <header>
+        <h1>Isha Juwale</h1>
+        <p>Web Developer | Designer | Creator</p>
+    </header>
+
+    <!-- About Section -->
+    <section id="about">
+        <h2>About Me</h2>
+        <img src="https://via.placeholder.com/150" alt="Isha Juwale">
+        <p>Hello! I am Isha Juwale, a passionate web developer skilled in HTML, CSS, and beginner JavaScript. I love creating responsive and user-friendly websites that bring ideas to life.</p>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="skills">
+        <h2>My Skills</h2>
+        <ul>
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+            <li>Responsive Design</li>
+            <li>Git & GitHub</li>
+        </ul>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="projects">
+        <h2>Projects</h2>
+
+        <div class="project">
+            <h3>Portfolio Website</h3>
+            <img src="https://via.placeholder.com/400x200" alt="Portfolio Project">
+            <p>A responsive personal portfolio website showcasing my projects and skills.</p>
+        </div>
+
+        <div class="project">
+            <h3>To-Do App</h3>
+            <img src="https://via.placeholder.com/400x200" alt="To-Do App Project">
+            <p>A simple to-do app built using HTML, CSS, and JavaScript to manage daily tasks.</p>
+        </div>
+    </section>
+
+    <!-- Resume Section -->
+    <section class="resume">
+        <h2>Resume</h2>
+        <p>Download my resume here: <a href="resume.pdf" download>Resume (PDF)</a></p>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact">
+        <h2>Contact Me</h2>
+        <p>Email: <a href="mailto:ishajuvale2005@gmail.com">ishajuvale2005@gmail.com</a></p>
+        <p>Phone: <a href="tel:+919309508259">+91 93095 08259</a></p>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        &copy; 2025 Isha Juwale. All Rights Reserved.
+    </footer>
+
+</body>
+</html>

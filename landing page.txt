@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Isha Juwale Landing Page</title>
+    <style>
+        /* General Styles */
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        /* Header */
+        header {
+            background-color: #0077cc;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        header h1 {
+            margin: 0;
+        }
+        nav {
+            margin-top: 10px;
+        }
+        nav a {
+            color: white;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: url('https://via.placeholder.com/1200x400') center/cover no-repeat;
+            color: white;
+            text-align: center;
+            padding: 100px 20px;
+        }
+        .hero h2 {
+            font-size: 2.5em;
+            margin-bottom: 20px;
+        }
+        .hero p {
+            font-size: 1.2em;
+            margin-bottom: 30px;
+        }
+        .hero button {
+            background-color: #ff6600;
+            color: white;
+            border: none;
+            padding: 15px 30px;
+            font-size: 1em;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+        .hero button:hover {
+            background-color: #e65c00;
+        }
+
+        /* Sections */
+        section {
+            padding: 60px 20px;
+            max-width: 1000px;
+            margin: auto;
+            background-color: white;
+            margin-bottom: 20px;
+            border-radius: 10px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+        }
+        section h2 {
+            text-align: center;
+            margin-bottom: 40px;
+            color: #0077cc;
+        }
+
+        /* Features Section */
+        .features {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-around;
+        }
+        .feature {
+            flex: 1 1 250px;
+            margin: 10px;
+            padding: 20px;
+            background-color: #e6f0fa;
+            text-align: center;
+            border-radius: 10px;
+        }
+        .feature img {
+            max-width: 100px;
+            margin-bottom: 15px;
+        }
+
+        /* About Section */
+        .about {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 20px;
+        }
+        .about img {
+            width: 250px;
+            border-radius: 10px;
+        }
+        .about p {
+            flex: 1;
+            font-size: 1.1em;
+        }
+
+        /* Contact Section */
+        .contact p {
+            text-align: center;
+            margin: 10px 0;
+        }
+        .contact a {
+            color: #0077cc;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 20px 0;
+        }
+
+        /* Responsive */
+        @media(max-width: 768px){
+            .about {
+                flex-direction: column;
+                text-align: center;
+            }
+            .feature {
+                flex: 1 1 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>Isha Juwale</h1>
+        <nav>
+            <a href="#features">Features</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <h2>Welcome to My Landing Page</h2>
+        <p>Creating simple, beautiful web pages with HTML and CSS</p>
+        <button>Get Started</button>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features">
+        <h2>Features</h2>
+        <div class="features">
+            <div class="feature">
+                <img src="https://via.placeholder.com/100" alt="Feature 1">
+                <h3>Responsive Design</h3>
+                <p>Layouts that look great on any device.</p>
+            </div>
+            <div class="feature">
+                <img src="https://via.placeholder.com/100" alt="Feature 2">
+                <h3>Easy Customization</h3>
+                <p>Change colors, text, and images quickly.</p>
+            </div>
+            <div class="feature">
+                <img src="https://via.placeholder.com/100" alt="Feature 3">
+                <h3>User Friendly</h3>
+                <p>Simple design for an amazing user experience.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+        <h2>About Me</h2>
+        <div class="about">
+            <img src="https://via.placeholder.com/250" alt="Isha Juwale">
+            <p>Hello! I am Isha Juwale, a beginner web developer passionate about building creative and responsive web pages using HTML and CSS. I enjoy learning new web technologies and improving my skills every day.</p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <h2>Contact Me</h2>
+        <p>Email: <a href="mailto:ishajuvale2005@gmail.com">ishajuvale2005@gmail.com</a></p>
+        <p>Phone: <a href="tel:+919309508259">+91 93095 08259</a></p>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        &copy; 2025 Isha Juwale. All Rights Reserved.
+    </footer>
+
+</body>
+</html>
